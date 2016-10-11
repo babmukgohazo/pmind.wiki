@@ -14,7 +14,7 @@
 	- second
 		- third man
 			- fourth man
-				- fourth man
+				- fifth man
 
 * unordered list
 	- second
