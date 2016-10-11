@@ -9,7 +9,7 @@
 	- second
 
 * unordered list
-	* second
+	- second
 
 * unordered 2
 
