@@ -1,12 +1,12 @@
 가나다라맙사아
 
-#	회의 템플릿
+#	회의 템플릿  
 굳굳
 
 ![Test_Image](https://i.vimeocdn.com/portrait/58832_300x300)
 
-##날짜(Date) - 09/16
-간다ㅏ
+##날짜(Date) - 09/16  
+굳굳
 ### asdf  good
 
 
@@ -14,13 +14,16 @@
 `int main()`
 
 
-   -               first dfjqiodwf  regerwgerw  weqfwqefweq
-가나다  
+- first dfjqiodwf  regerwgerw  weqfwqefweq 가나다
 마바사
+
 	-                 		 second
 		- hird man
 			- fourth man
-				- fifth man
+				- fifth man  
+테스트
+
+-마나자
 맨
 
 굳굳
