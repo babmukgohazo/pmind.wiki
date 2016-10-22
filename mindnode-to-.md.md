@@ -1,6 +1,6 @@
 가나다라맙사아
 
-#회의 템플릿
+#	회의 템플릿
 굳굳
 
 ![Test_Image](https://i.vimeocdn.com/portrait/58832_300x300)
@@ -14,11 +14,11 @@
 `int main()`
 
 
-+ first
+   -               first dfjqiodwf  regerwgerw  weqfwqefweq
 가나다  
 마바사
-	- second
-		- third man
+	-                 		 second
+		- hird man
 			- fourth man
 				- fifth man
 맨
