@@ -19,6 +19,8 @@ Welcome to the pmind wiki!
 
 		- 고정된 시간
 
+			- adsflasdf
+
 - 다음 모임까지 해올 것
 
 	- 아이디어 3개씩
